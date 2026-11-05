@@ -101,4 +101,3 @@ Problem 2는 **① → ② → ③** 순서로 실행해야 합니다. ③은 �
 ---
 
 팀원: 이유진 (성균관대 컴퓨터교육과) · 박종혁 (서울시립대 컴퓨터과학부) · 강민성 (서울과학기술대 인공지능응용학과)
-전체 실행 가이드와 알려진 이슈는 [원본 팀 저장소 README](https://github.com/jongparks/2026-AICOSS-DeepLearning-Bootcamp#readme)를 참고하세요.
