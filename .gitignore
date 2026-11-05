@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+submission*.csv
+debug_task2_*.csv
+.DS_Store
