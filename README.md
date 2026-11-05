@@ -1,7 +1,6 @@
 # MLLM Visual Chain-of-Thought for Classification & Reasoning Segmentation
 
 > 🏆 **2026 여름 산학협력 실습중심 딥러닝 부트캠프 — 서울시립대학교 인공지능혁신융합대학사업단장상 (2026.08)**
-> 6조 eclipse · 팀 프로젝트 · 원본 팀 저장소: [jongparks/2026-AICOSS-DeepLearning-Bootcamp](https://github.com/jongparks/2026-AICOSS-DeepLearning-Bootcamp)
 
 **English summary** — Without any fine-tuning, our team solved two vision competitions using only a pretrained MLLM (Qwen3-VL-8B-Instruct) and SAM2.1. We designed a 2-turn *Visual Chain-of-Thought* pipeline: the model first points out evidence regions as bounding boxes, then reasons over the zoomed crops to answer. We reached **0.765 accuracy** on 8-way store-type classification. For reasoning segmentation, we passed Qwen's box and point predictions to SAM2.1 and reached **0.50968 Dice** with an OR-ensemble of two prompt variants. I took part in every stage of the project, from pipeline design and prompt experiments to failure analysis and the final presentation.
 
